@@ -1,0 +1,3 @@
+from config.attachments_config import print_config_summary, get_data_config
+
+print_config_summary()
